@@ -1,0 +1,352 @@
+[
+  {
+    "date": "2027-01-03",
+    "category": "ekadashi",
+    "tithi_mr": "पौष कृष्ण एकादशी (सफला एकादशी)",
+    "tithi_en": "Pausha Krishna Ekadashi (Saphala Ekadashi)",
+    "title_mr": "सफला एकादशी उपवास",
+    "title_en": "Saphala Ekadashi Fasting",
+    "desc_mr": "नवीन वर्षातील पहिली एकादशी. उपवास, नामस्मरण व भजन-कीर्तनासाठी शुभ दिवस.",
+    "desc_en": "First Ekadashi of the year, observed with fasting, Naam Smaran, and devotional chanting."
+  },
+  {
+    "date": "2027-01-15",
+    "category": "utsav",
+    "tithi_mr": "पौष शुद्ध सप्तमी • मकर संक्रमण",
+    "tithi_en": "Pausha Shuddha Saptami • Makar Sankranti",
+    "title_mr": "मकर संक्रांत पर्व",
+    "title_en": "Makar Sankranti Parva",
+    "desc_mr": "सूर्याचे मकर राशीत संक्रमण. स्नान, दान व नामस्मरणाचे विशेष पुण्यफळ सांगणारे पर्व.",
+    "desc_en": "Auspicious solar transition celebrated with charity, prayer, and devotional remembrance."
+  },
+  {
+    "date": "2027-01-19",
+    "category": "ekadashi",
+    "tithi_mr": "पौष शुद्ध एकादशी (पुत्रदा एकादशी)",
+    "tithi_en": "Pausha Shuddha Ekadashi (Putrada Ekadashi)",
+    "title_mr": "पौष पुत्रदा एकादशी",
+    "title_en": "Pausha Putrada Ekadashi",
+    "desc_mr": "पौष शुक्ल पक्षातील पावन एकादशी व्रत व नामस्मरण दिवस.",
+    "desc_en": "Sacred Ekadashi fasting and prayer observance in the bright fortnight of Pausha."
+  },
+  {
+    "date": "2027-02-02",
+    "category": "ekadashi",
+    "tithi_mr": "माघ कृष्ण एकादशी (षट्तिला एकादशी)",
+    "tithi_en": "Magha Krishna Ekadashi (Shattila Ekadashi)",
+    "title_mr": "षट्तिला एकादशी उपवास",
+    "title_en": "Shattila Ekadashi Fasting",
+    "desc_mr": "माघ महिन्यातील कृष्ण एकादशी व्रत व ईश्वर नामस्मरण.",
+    "desc_en": "Ekadashi observance in the dark fortnight of Magha dedicated to devotion and fasting."
+  },
+  {
+    "date": "2027-02-14",
+    "category": "jayanti",
+    "tithi_mr": "माघ शुद्ध अष्टमी",
+    "tithi_en": "Magha Shuddha Ashtami",
+    "title_mr": "श्री गोविंदप्रभू (गुंडम राऊळ) जयंती",
+    "title_en": "Shri Govindaprabhu Jayanti",
+    "desc_mr": "पंचावतारांपैकी ऋद्धिपूर निवासी श्री गोविंदप्रभू महाराजांचा पावन जन्मोत्सव. ऋद्धिपूर येथे विशेष यात्रा व उत्सव साजरा होतो.",
+    "desc_en": "Birth anniversary of Shri Govindaprabhu Maharaj of Riddhpur, celebrated with special Aarti, Bhajan, and gatherings."
+  },
+  {
+    "date": "2027-02-17",
+    "category": "ekadashi",
+    "tithi_mr": "माघ शुद्ध एकादशी (जया एकादशी)",
+    "tithi_en": "Magha Shuddha Ekadashi (Jaya Ekadashi)",
+    "title_mr": "जया एकादशी उपवास",
+    "title_en": "Jaya Ekadashi Fasting",
+    "desc_mr": "माघ शुद्ध एकादशी व्रत, उपवास व नित्य भजन-स्तोत्र पठण.",
+    "desc_en": "Auspicious Magha Shukla Ekadashi fasting and devotional reading."
+  },
+  {
+    "date": "2027-03-03",
+    "category": "ekadashi",
+    "tithi_mr": "फाल्गुन कृष्ण एकादशी (विजया एकादशी)",
+    "tithi_en": "Phalguna Krishna Ekadashi (Vijaya Ekadashi)",
+    "title_mr": "विजया एकादशी उपवास",
+    "title_en": "Vijaya Ekadashi Fasting",
+    "desc_mr": "फाल्गुन कृष्ण पक्षातील एकादशी व्रत व नामस्मरण.",
+    "desc_en": "Sacred Ekadashi observance in Phalguna Krishna Paksha."
+  },
+  {
+    "date": "2027-03-18",
+    "category": "ekadashi",
+    "tithi_mr": "फाल्गुन शुद्ध एकादशी (आमलकी एकादशी)",
+    "tithi_en": "Phalguna Shuddha Ekadashi (Amalaki Ekadashi)",
+    "title_mr": "आमलकी एकादशी उपवास",
+    "title_en": "Amalaki Ekadashi Fasting",
+    "desc_mr": "फाल्गुन शुद्ध एकादशी निमित्त उपवास व नामस्मरण.",
+    "desc_en": "Ekadashi fasting and prayer in the bright fortnight of Phalguna."
+  },
+  {
+    "date": "2027-04-02",
+    "category": "ekadashi",
+    "tithi_mr": "चैत्र कृष्ण एकादशी (पापमोचनी एकादशी)",
+    "tithi_en": "Chaitra Krishna Ekadashi (Papamochani Ekadashi)",
+    "title_mr": "पापमोचनी एकादशी उपवास",
+    "title_en": "Papamochani Ekadashi Fasting",
+    "desc_mr": "चैत्र कृष्ण एकादशी व्रत व ईश्वर चिंतन.",
+    "desc_en": "Ekadashi observance in Chaitra Krishna Paksha."
+  },
+  {
+    "date": "2027-04-07",
+    "category": "utsav",
+    "tithi_mr": "चैत्र शुद्ध प्रतिपदा • संवत्सर प्रारंभ",
+    "tithi_en": "Chaitra Shuddha Pratipada • Marathi New Year",
+    "title_mr": "गुढीपाडवा व नववर्ष प्रारंभ",
+    "title_en": "Gudhi Padwa & New Year",
+    "desc_mr": "मराठी नववर्षारंभ दिन. सर्व स्थानांवर मंगल पूजा, ध्वजारोहण व आरती केली जाते.",
+    "desc_en": "Traditional Marathi New Year marked with morning worship, flag hoisting, and Aarti at Mahanubhav Sthans."
+  },
+  {
+    "date": "2027-04-17",
+    "category": "ekadashi",
+    "tithi_mr": "चैत्र शुद्ध एकादशी (कामदा एकादशी)",
+    "tithi_en": "Chaitra Shuddha Ekadashi (Kamada Ekadashi)",
+    "title_mr": "कामदा एकादशी उपवास",
+    "title_en": "Kamada Ekadashi Fasting",
+    "desc_mr": "चैत्र शुद्ध एकादशी व्रत व नामस्मरण.",
+    "desc_en": "Sacred Ekadashi observance in Chaitra Shukla Paksha."
+  },
+  {
+    "date": "2027-05-02",
+    "category": "ekadashi",
+    "tithi_mr": "वैशाख कृष्ण एकादशी (वरुथिनी एकादशी)",
+    "tithi_en": "Vaishakha Krishna Ekadashi (Varuthini Ekadashi)",
+    "title_mr": "वरुथिनी एकादशी उपवास",
+    "title_en": "Varuthini Ekadashi Fasting",
+    "desc_mr": "वैशाख कृष्ण एकादशी निमित्त उपवास व नामस्मरण.",
+    "desc_en": "Ekadashi fasting and devotional chanting in Vaishakha."
+  },
+  {
+    "date": "2027-05-09",
+    "category": "utsav",
+    "tithi_mr": "वैशाख शुद्ध तृतीया",
+    "tithi_en": "Vaishakha Shuddha Tritiya",
+    "title_mr": "अक्षय्य तृतीया पर्व",
+    "title_en": "Akshaya Tritiya Parva",
+    "desc_mr": "साडेतीन मुहूर्तांपैकी एक अत्यंत शुभ दिवस. दानधर्म, पूजा व सत्कर्मासाठी विशेष पर्व.",
+    "desc_en": "One of the most auspicious days for charity, worship, and devotional observances."
+  },
+  {
+    "date": "2027-05-16",
+    "category": "ekadashi",
+    "tithi_mr": "वैशाख शुद्ध एकादशी (मोहिनी एकादशी)",
+    "tithi_en": "Vaishakha Shuddha Ekadashi (Mohini Ekadashi)",
+    "title_mr": "मोहिनी एकादशी उपवास",
+    "title_en": "Mohini Ekadashi Fasting",
+    "desc_mr": "वैशाख शुद्ध एकादशी व्रत व भजन-कीर्तन.",
+    "desc_en": "Auspicious Ekadashi observance in Vaishakha Shukla Paksha."
+  },
+  {
+    "date": "2027-06-01",
+    "category": "ekadashi",
+    "tithi_mr": "ज्येष्ठ कृष्ण एकादशी (अपरा एकादशी)",
+    "tithi_en": "Jyeshtha Krishna Ekadashi (Apara Ekadashi)",
+    "title_mr": "अपरा एकादशी उपवास",
+    "title_en": "Apara Ekadashi Fasting",
+    "desc_mr": "ज्येष्ठ कृष्ण एकादशी व्रत व नामस्मरण.",
+    "desc_en": "Ekadashi fasting in the dark fortnight of Jyeshtha."
+  },
+  {
+    "date": "2027-06-14",
+    "category": "ekadashi",
+    "tithi_mr": "ज्येष्ठ शुद्ध एकादशी (निर्जला एकादशी)",
+    "tithi_en": "Jyeshtha Shuddha Ekadashi (Nirjala Ekadashi)",
+    "title_mr": "निर्जला एकादशी महाव्रत",
+    "title_en": "Nirjala Ekadashi Vrat",
+    "desc_mr": "वर्षभरातील सर्व एकादशींचे फळ देणारी अत्यंत महत्त्वाची निर्जला एकादशी.",
+    "desc_en": "One of the most sacred Ekadashi fasts of the year, dedicated to intense Naam Smaran."
+  },
+  {
+    "date": "2027-06-30",
+    "category": "ekadashi",
+    "tithi_mr": "आषाढ कृष्ण एकादशी (योगिनी एकादशी)",
+    "tithi_en": "Ashadha Krishna Ekadashi (Yogini Ekadashi)",
+    "title_mr": "योगिनी एकादशी उपवास",
+    "title_en": "Yogini Ekadashi Fasting",
+    "desc_mr": "आषाढ कृष्ण एकादशी व्रत व नामस्मरण.",
+    "desc_en": "Ekadashi observance in Ashadha Krishna Paksha."
+  },
+  {
+    "date": "2027-07-14",
+    "category": "ekadashi",
+    "tithi_mr": "आषाढ शुद्ध एकादशी (देवशयनी आषाढी एकादशी)",
+    "tithi_en": "Ashadha Shuddha Ekadashi (Devshayani Ashadhi Ekadashi)",
+    "title_mr": "आषाढी एकादशी महापर्व",
+    "title_en": "Ashadhi Ekadashi Mahaparva",
+    "desc_mr": "चातुर्मास प्रारंभ व महाराष्ट्रातील अत्यंत पावन आषाढी एकादशी उत्सव. सर्वत्र भजन, नामस्मरण व उपवास केला जातो.",
+    "desc_en": "Major Ekadashi festival marking the start of Chaturmas, observed with fasting and continuous devotional singing."
+  },
+  {
+    "date": "2027-07-18",
+    "category": "utsav",
+    "tithi_mr": "आषाढ शुद्ध पौर्णिमा",
+    "tithi_en": "Ashadha Shuddha Purnima",
+    "title_mr": "गुरुपौर्णिमा उत्सव",
+    "title_en": "Guru Purnima Utsav",
+    "desc_mr": "सर्वज्ञ श्री चक्रधर स्वामी व पंथातील आचार्य-गुरूंच्या चरणी कृतज्ञता व पूजन अर्पण करण्याचा पावन दिवस.",
+    "desc_en": "Sacred day to offer gratitude and worship to Sarvajna Shri Chakradhar Swami and revered Acharyas."
+  },
+  {
+    "date": "2027-07-29",
+    "category": "ekadashi",
+    "tithi_mr": "श्रावण कृष्ण एकादशी (कामिका एकादशी)",
+    "tithi_en": "Shravana Krishna Ekadashi (Kamika Ekadashi)",
+    "title_mr": "कामिका एकादशी उपवास",
+    "title_en": "Kamika Ekadashi Fasting",
+    "desc_mr": "पवित्र श्रावण महिन्यातील कृष्ण एकादशी व्रत.",
+    "desc_en": "Ekadashi fasting during the sacred month of Shravana."
+  },
+  {
+    "date": "2027-08-12",
+    "category": "ekadashi",
+    "tithi_mr": "श्रावण शुद्ध एकादशी (पुत्रदा एकादशी)",
+    "tithi_en": "Shravana Shuddha Ekadashi (Putrada Ekadashi)",
+    "title_mr": "श्रावण पुत्रदा एकादशी",
+    "title_en": "Shravana Putrada Ekadashi",
+    "desc_mr": "श्रावण शुद्ध एकादशी निमित्त उपवास व नामस्मरण.",
+    "desc_en": "Auspicious Ekadashi observance in Shravana Shukla Paksha."
+  },
+  {
+    "date": "2027-08-25",
+    "category": "jayanti",
+    "tithi_mr": "श्रावण कृष्ण अष्टमी",
+    "tithi_en": "Shravana Krishna Ashtami",
+    "title_mr": "श्रीकृष्ण जन्माष्टमी उत्सव",
+    "title_en": "Shri Krishna Janmashtami",
+    "desc_mr": "पंचावतार श्रीकृष्ण चक्रवर्तींचा पावन जन्मोत्सव. सर्व स्थानांवर रात्री १२ वाजेपर्यंत भजन, कीर्तन व जन्मसोहळा साजरा होतो.",
+    "desc_en": "Birth celebration of Avatar Shri Krishna, celebrated with midnight devotional singing and Aarti."
+  },
+  {
+    "date": "2027-08-28",
+    "category": "ekadashi",
+    "tithi_mr": "भाद्रपद कृष्ण एकादशी (अजा एकादशी)",
+    "tithi_en": "Bhadrapada Krishna Ekadashi (Aja Ekadashi)",
+    "title_mr": "अजा एकादशी उपवास",
+    "title_en": "Aja Ekadashi Fasting",
+    "desc_mr": "भाद्रपद कृष्ण एकादशी व्रत व ईश्वर चिंतन.",
+    "desc_en": "Ekadashi observance in Bhadrapada Krishna Paksha."
+  },
+  {
+    "date": "2027-09-02",
+    "category": "jayanti",
+    "tithi_mr": "भाद्रपद शुद्ध द्वितीया",
+    "tithi_en": "Bhadrapada Shuddha Dwitiya",
+    "title_mr": "श्री चक्रधर स्वामी अवतार दिन (जयंती)",
+    "title_en": "Shri Chakradhar Swami Jayanti",
+    "desc_mr": "महानुभाव पंथाचे संस्थापक सर्वज्ञ श्री चक्रधर स्वामींचा मुख्य अवतार दिन. सर्व मंदिरे व स्थानांवर भव्य उत्सव, मिरवणूक व महाप्रसाद आयोजित केला जातो.",
+    "desc_en": "Primary appearance celebration of Sarvajna Shri Chakradhar Swami, founder of the Mahanubhav Panth, observed with grand festivities."
+  },
+  {
+    "date": "2027-09-11",
+    "category": "ekadashi",
+    "tithi_mr": "भाद्रपद शुद्ध एकादशी (परिवर्तिनी एकादशी)",
+    "tithi_en": "Bhadrapada Shuddha Ekadashi (Parivartini Ekadashi)",
+    "title_mr": "परिवर्तिनी एकादशी उपवास",
+    "title_en": "Parivartini Ekadashi Fasting",
+    "desc_mr": "भाद्रपद शुद्ध एकादशी व्रत व नामस्मरण.",
+    "desc_en": "Sacred Ekadashi observance in Bhadrapada Shukla Paksha."
+  },
+  {
+    "date": "2027-09-26",
+    "category": "ekadashi",
+    "tithi_mr": "आश्विन कृष्ण एकादशी (इंदिरा एकादशी)",
+    "tithi_en": "Ashwin Krishna Ekadashi (Indira Ekadashi)",
+    "title_mr": "इंदिरा एकादशी उपवास",
+    "title_en": "Indira Ekadashi Fasting",
+    "desc_mr": "पितृपक्षातील आश्विन कृष्ण एकादशी व्रत व नामस्मरण.",
+    "desc_en": "Ekadashi fasting during Ashwin Krishna Paksha."
+  },
+  {
+    "date": "2027-10-09",
+    "category": "utsav",
+    "tithi_mr": "आश्विन शुद्ध दशमी",
+    "tithi_en": "Ashwin Shuddha Dashami",
+    "title_mr": "विजयादशमी (दसरा) उत्सव",
+    "title_en": "Vijayadashami (Dussehra)",
+    "desc_mr": "साडेतीन मुहूर्तांपैकी एक पावन सण. सर्व स्थानांवर विशेष पूजा, आरती व सीमोल्लंघन उत्सव साजरा होतो.",
+    "desc_en": "Auspicious Vijayadashami festival celebrated with special worship and community gatherings."
+  },
+  {
+    "date": "2027-10-11",
+    "category": "ekadashi",
+    "tithi_mr": "आश्विन शुद्ध एकादशी (पापांकुशा एकादशी)",
+    "tithi_en": "Ashwin Shuddha Ekadashi (Papankusha Ekadashi)",
+    "title_mr": "पापांकुशा एकादशी उपवास",
+    "title_en": "Papankusha Ekadashi Fasting",
+    "desc_mr": "आश्विन शुद्ध एकादशी निमित्त उपवास व नामस्मरण.",
+    "desc_en": "Ekadashi observance in Ashwin Shukla Paksha."
+  },
+  {
+    "date": "2027-10-25",
+    "category": "ekadashi",
+    "tithi_mr": "कार्तिक कृष्ण एकादशी (रमा एकादशी)",
+    "tithi_en": "Kartika Krishna Ekadashi (Rama Ekadashi)",
+    "title_mr": "रमा एकादशी उपवास",
+    "title_en": "Rama Ekadashi Fasting",
+    "desc_mr": "कार्तिक कृष्ण एकादशी व्रत व दीपोत्सवापूर्वीचे नामस्मरण.",
+    "desc_en": "Ekadashi fasting in Kartika Krishna Paksha."
+  },
+  {
+    "date": "2027-10-29",
+    "category": "utsav",
+    "tithi_mr": "आश्विन अमावस्या • दीपावली",
+    "tithi_en": "Ashwin Amavasya • Deepavali",
+    "title_mr": "दीपावली उत्सव",
+    "title_en": "Deepavali Festival",
+    "desc_mr": "सर्व स्थाने व घरांमध्ये दीपप्रज्वलन, मंगल आरती आणि ईश्वराचे नामस्मरण करून दिवाळी साजरी केली जाते.",
+    "desc_en": "Festival of lights celebrated with lamp lighting, devotional Aarti, and prayers."
+  },
+  {
+    "date": "2027-11-10",
+    "category": "ekadashi",
+    "tithi_mr": "कार्तिक शुद्ध एकादशी (प्रबोधिनी कार्तिकी एकादशी)",
+    "tithi_en": "Kartika Shuddha Ekadashi (Prabodhini Kartiki Ekadashi)",
+    "title_mr": "कार्तिकी एकादशी महापर्व",
+    "title_en": "Kartiki Ekadashi Mahaparva",
+    "desc_mr": "चातुर्मास समाप्ती व कार्तिकी एकादशी महापर्व. उपवास, रात्रभर भजन व नामस्मरण केले जाते.",
+    "desc_en": "Major Ekadashi festival marking the culmination of Chaturmas, observed with fasting and devotional singing."
+  },
+  {
+    "date": "2027-11-24",
+    "category": "ekadashi",
+    "tithi_mr": "मार्गशीर्ष कृष्ण एकादशी (उत्पत्ती एकादशी)",
+    "tithi_en": "Margashirsha Krishna Ekadashi (Utpatti Ekadashi)",
+    "title_mr": "उत्पत्ती एकादशी उपवास",
+    "title_en": "Utpatti Ekadashi Fasting",
+    "desc_mr": "मार्गशीर्ष कृष्ण एकादशी व्रत व नामस्मरण.",
+    "desc_en": "Ekadashi observance in Margashirsha Krishna Paksha."
+  },
+  {
+    "date": "2027-12-09",
+    "category": "ekadashi",
+    "tithi_mr": "मार्गशीर्ष शुद्ध एकादशी (मोक्षदा एकादशी)",
+    "tithi_en": "Margashirsha Shuddha Ekadashi (Mokshada Ekadashi)",
+    "title_mr": "मोक्षदा एकादशी व गीता जयंती",
+    "title_en": "Mokshada Ekadashi & Gita Jayanti",
+    "desc_mr": "श्रीमद्भगवद्गीता उपदेश दिन व मोक्षदा एकादशी पर्व.",
+    "desc_en": "Sacred observance of Mokshada Ekadashi and Gita Jayanti."
+  },
+  {
+    "date": "2027-12-13",
+    "category": "jayanti",
+    "tithi_mr": "मार्गशीर्ष शुद्ध पौर्णिमा",
+    "tithi_en": "Margashirsha Shuddha Purnima",
+    "title_mr": "श्री दत्तात्रेय प्रभू जयंती उत्सव",
+    "title_en": "Shri Dattatreya Prabhu Jayanti",
+    "desc_mr": "पंचावतारांपैकी आद्य अवतार श्री दत्तात्रेय प्रभूंचा पावन जन्मोत्सव. सर्व स्थानांवर विशेष पूजा व उत्सव साजरा होतो.",
+    "desc_en": "Birth anniversary of Shri Dattatreya Prabhu, celebrated with special worship and Aarti across all Sthans."
+  },
+  {
+    "date": "2027-12-23",
+    "category": "ekadashi",
+    "tithi_mr": "पौष कृष्ण एकादशी (सफला एकादशी)",
+    "tithi_en": "Pausha Krishna Ekadashi (Saphala Ekadashi)",
+    "title_mr": "सफला एकादशी उपवास",
+    "title_en": "Saphala Ekadashi Fasting",
+    "desc_mr": "वर्षातील शेवटची पावन एकादशी व नामस्मरण दिवस.",
+    "desc_en": "Final Ekadashi fasting observance of 2027."
+  }
+]
