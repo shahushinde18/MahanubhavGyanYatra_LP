@@ -6,8 +6,8 @@
     "tithi_en": "Pausha Krishna Ekadashi (Saphala Ekadashi)",
     "title_mr": "सफला एकादशी उपवास",
     "title_en": "Saphala Ekadashi Fasting",
-    "desc_mr": "नवीन वर्षातील पहिली एकादशी. उपवास, नामस्मरण व भजन-कीर्तनासाठी शुभ दिवस.",
-    "desc_en": "First Ekadashi of the year, observed with fasting, Naam Smaran, and devotional chanting."
+    "desc_mr": "नवीन वर्षातील पहिली पावन एकादशी. उपवास, नामस्मरण व भजन-कीर्तनासाठी शुभ दिवस.",
+    "desc_en": "First Ekadashi of 2027, observed with fasting, Naam Smaran, and devotional chanting."
   },
   {
     "date": "2027-01-15",
@@ -20,14 +20,24 @@
     "desc_en": "Auspicious solar transition celebrated with charity, prayer, and devotional remembrance."
   },
   {
-    "date": "2027-01-19",
+    "date": "2027-01-18",
     "category": "ekadashi",
-    "tithi_mr": "पौष शुद्ध एकादशी (पुत्रदा एकादशी)",
-    "tithi_en": "Pausha Shuddha Ekadashi (Putrada Ekadashi)",
+    "tithi_mr": "पौष शुद्ध एकादशी (स्मार्त: १८ जाने • भागवत: १९ जाने)",
+    "tithi_en": "Pausha Shuddha Ekadashi (Smarta: Jan 18 • Vaishnava: Jan 19)",
     "title_mr": "पौष पुत्रदा एकादशी",
     "title_en": "Pausha Putrada Ekadashi",
-    "desc_mr": "पौष शुक्ल पक्षातील पावन एकादशी व्रत व नामस्मरण दिवस.",
-    "desc_en": "Sacred Ekadashi fasting and prayer observance in the bright fortnight of Pausha."
+    "desc_mr": "पौष शुक्ल पक्षातील पुत्रदा एकादशी. स्मार्त एकादशी सोमवार १८ जानेवारी व भागवत (उदय तिथी) एकादशी मंगळवार १९ जानेवारी रोजी साजरी केली जाते.",
+    "desc_en": "Sacred Putrada Ekadashi in Pausha Shukla Paksha. Observed on Mon Jan 18 (Smarta) and Tue Jan 19 (Vaishnava / sunrise tithi)."
+  },
+  {
+    "date": "2027-01-26",
+    "category": "holiday",
+    "tithi_mr": "राष्ट्रीय सण • प्रजासत्ताक दिन",
+    "tithi_en": "National Holiday • Republic Day",
+    "title_mr": "भारतीय प्रजासत्ताक दिन",
+    "title_en": "Republic Day of India",
+    "desc_mr": "भारताचा राष्ट्रीय सण व सार्वजनिक सुट्टीचा दिवस.",
+    "desc_en": "National holiday celebrating the adoption of the Constitution of India."
   },
   {
     "date": "2027-02-02",
@@ -60,14 +70,24 @@
     "desc_en": "Auspicious Magha Shukla Ekadashi fasting and devotional reading."
   },
   {
-    "date": "2027-03-03",
+    "date": "2027-02-19",
+    "category": "holiday",
+    "tithi_mr": "महाराष्ट्र राज्य सुट्टी • शिवजयंती",
+    "tithi_en": "Maharashtra Public Holiday • Shivaji Jayanti",
+    "title_mr": "छत्रपती शिवाजी महाराज जयंती",
+    "title_en": "Chhatrapati Shivaji Maharaj Jayanti",
+    "desc_mr": "हिंदवी स्वराज्याचे संस्थापक छत्रपती शिवाजी महाराज जयंती (महाराष्ट्र राज्य सार्वजनिक सुट्टी).",
+    "desc_en": "Birth anniversary of Chhatrapati Shivaji Maharaj, observed as a public holiday in Maharashtra."
+  },
+  {
+    "date": "2027-03-04",
     "category": "ekadashi",
-    "tithi_mr": "फाल्गुन कृष्ण एकादशी (विजया एकादशी)",
-    "tithi_en": "Phalguna Krishna Ekadashi (Vijaya Ekadashi)",
+    "tithi_mr": "फाल्गुन कृष्ण एकादशी (विजया एकादशी • भागवत: ५ मार्च)",
+    "tithi_en": "Phalguna Krishna Ekadashi (Vijaya Ekadashi • Vaishnava: Mar 5)",
     "title_mr": "विजया एकादशी उपवास",
     "title_en": "Vijaya Ekadashi Fasting",
-    "desc_mr": "फाल्गुन कृष्ण पक्षातील एकादशी व्रत व नामस्मरण.",
-    "desc_en": "Sacred Ekadashi observance in Phalguna Krishna Paksha."
+    "desc_mr": "फाल्गुन कृष्ण पक्षातील विजया एकादशी व्रत (गुरुवार ४ मार्च व भागवत/महाद्वादशी शुक्रवार ५ मार्च).",
+    "desc_en": "Sacred Vijaya Ekadashi observance in Phalguna Krishna Paksha (Thu Mar 4; Vaishnava/Mahadwadashi Fri Mar 5)."
   },
   {
     "date": "2027-03-18",
@@ -100,6 +120,16 @@
     "desc_en": "Traditional Marathi New Year marked with morning worship, flag hoisting, and Aarti at Mahanubhav Sthans."
   },
   {
+    "date": "2027-04-14",
+    "category": "holiday",
+    "tithi_mr": "राष्ट्रीय सुट्टी • आंबेडकर जयंती",
+    "tithi_en": "Public Holiday • Ambedkar Jayanti",
+    "title_mr": "डॉ. बाबासाहेब आंबेडकर जयंती",
+    "title_en": "Dr. Babasaheb Ambedkar Jayanti",
+    "desc_mr": "भारतीय राज्यघटनेचे शिल्पकार भारतरत्न डॉ. बाबासाहेब आंबेडकर यांची जयंती.",
+    "desc_en": "Birth anniversary of Bharat Ratna Dr. B. R. Ambedkar, observed as a public holiday across India."
+  },
+  {
     "date": "2027-04-17",
     "category": "ekadashi",
     "tithi_mr": "चैत्र शुद्ध एकादशी (कामदा एकादशी)",
@@ -108,6 +138,16 @@
     "title_en": "Kamada Ekadashi Fasting",
     "desc_mr": "चैत्र शुद्ध एकादशी व्रत व नामस्मरण.",
     "desc_en": "Sacred Ekadashi observance in Chaitra Shukla Paksha."
+  },
+  {
+    "date": "2027-05-01",
+    "category": "holiday",
+    "tithi_mr": "महाराष्ट्र राज्य स्थापना दिन",
+    "tithi_en": "Maharashtra State Formation Day",
+    "title_mr": "महाराष्ट्र दिन व कामगार दिन",
+    "title_en": "Maharashtra Day & Labour Day",
+    "desc_mr": "महाराष्ट्र राज्य स्थापना दिन व आंतरराष्ट्रीय कामगार दिन (महाराष्ट्र सार्वजनिक सुट्टी).",
+    "desc_en": "Commemorates the formation of the state of Maharashtra on 1 May 1960."
   },
   {
     "date": "2027-05-02",
@@ -152,12 +192,12 @@
   {
     "date": "2027-06-14",
     "category": "ekadashi",
-    "tithi_mr": "ज्येष्ठ शुद्ध एकादशी (निर्जला एकादशी)",
-    "tithi_en": "Jyeshtha Shuddha Ekadashi (Nirjala Ekadashi)",
+    "tithi_mr": "ज्येष्ठ शुद्ध एकादशी (निर्जला • भागवत: १५ जून)",
+    "tithi_en": "Jyeshtha Shuddha Ekadashi (Nirjala • Vaishnava: Jun 15)",
     "title_mr": "निर्जला एकादशी महाव्रत",
     "title_en": "Nirjala Ekadashi Vrat",
-    "desc_mr": "वर्षभरातील सर्व एकादशींचे फळ देणारी अत्यंत महत्त्वाची निर्जला एकादशी.",
-    "desc_en": "One of the most sacred Ekadashi fasts of the year, dedicated to intense Naam Smaran."
+    "desc_mr": "वर्षभरातील सर्व एकादशींचे फळ देणारी निर्जला एकादशी (सोमवार १४ जून व भागवत/महाद्वादशी मंगळवार १५ जून).",
+    "desc_en": "One of the most sacred Ekadashi fasts of the year (Mon Jun 14; Vaishnava/Mahadwadashi Tue Jun 15)."
   },
   {
     "date": "2027-06-30",
@@ -192,12 +232,12 @@
   {
     "date": "2027-07-29",
     "category": "ekadashi",
-    "tithi_mr": "श्रावण कृष्ण एकादशी (कामिका एकादशी)",
-    "tithi_en": "Shravana Krishna Ekadashi (Kamika Ekadashi)",
+    "tithi_mr": "श्रावण कृष्ण एकादशी (स्मार्त: २९ जुलै • भागवत: ३० जुलै)",
+    "tithi_en": "Shravana Krishna Ekadashi (Smarta: Jul 29 • Vaishnava: Jul 30)",
     "title_mr": "कामिका एकादशी उपवास",
     "title_en": "Kamika Ekadashi Fasting",
-    "desc_mr": "पवित्र श्रावण महिन्यातील कृष्ण एकादशी व्रत.",
-    "desc_en": "Ekadashi fasting during the sacred month of Shravana."
+    "desc_mr": "पवित्र श्रावण महिन्यातील कामिका एकादशी व्रत (गुरुवार २९ जुलै व भागवत एकादशी शुक्रवार ३० जुलै).",
+    "desc_en": "Ekadashi fasting during the sacred month of Shravana (Thu Jul 29 Smarta; Fri Jul 30 Vaishnava)."
   },
   {
     "date": "2027-08-12",
@@ -208,6 +248,16 @@
     "title_en": "Shravana Putrada Ekadashi",
     "desc_mr": "श्रावण शुद्ध एकादशी निमित्त उपवास व नामस्मरण.",
     "desc_en": "Auspicious Ekadashi observance in Shravana Shukla Paksha."
+  },
+  {
+    "date": "2027-08-15",
+    "category": "holiday",
+    "tithi_mr": "राष्ट्रीय सण • स्वातंत्र्य दिन",
+    "tithi_en": "National Holiday • Independence Day",
+    "title_mr": "भारतीय स्वातंत्र्य दिन",
+    "title_en": "Independence Day of India",
+    "desc_mr": "भारताचा राष्ट्रीय स्वातंत्र्य दिन व सार्वजनिक सुट्टी.",
+    "desc_en": "National holiday celebrating India's independence."
   },
   {
     "date": "2027-08-25",
@@ -242,12 +292,12 @@
   {
     "date": "2027-09-11",
     "category": "ekadashi",
-    "tithi_mr": "भाद्रपद शुद्ध एकादशी (परिवर्तिनी एकादशी)",
-    "tithi_en": "Bhadrapada Shuddha Ekadashi (Parivartini Ekadashi)",
+    "tithi_mr": "भाद्रपद शुद्ध एकादशी (परिवर्तिनी • भागवत: १२ सप्टें)",
+    "tithi_en": "Bhadrapada Shuddha Ekadashi (Parivartini • Vaishnava: Sep 12)",
     "title_mr": "परिवर्तिनी एकादशी उपवास",
     "title_en": "Parivartini Ekadashi Fasting",
-    "desc_mr": "भाद्रपद शुद्ध एकादशी व्रत व नामस्मरण.",
-    "desc_en": "Sacred Ekadashi observance in Bhadrapada Shukla Paksha."
+    "desc_mr": "भाद्रपद शुद्ध एकादशी व्रत (शनिवार ११ सप्टेंबर व भागवत/विजया महाद्वादशी रविवार १२ सप्टेंबर).",
+    "desc_en": "Sacred Ekadashi observance in Bhadrapada Shukla Paksha (Sat Sep 11; Vaishnava/Mahadwadashi Sun Sep 12)."
   },
   {
     "date": "2027-09-26",
@@ -258,6 +308,16 @@
     "title_en": "Indira Ekadashi Fasting",
     "desc_mr": "पितृपक्षातील आश्विन कृष्ण एकादशी व्रत व नामस्मरण.",
     "desc_en": "Ekadashi fasting during Ashwin Krishna Paksha."
+  },
+  {
+    "date": "2027-10-02",
+    "category": "holiday",
+    "tithi_mr": "राष्ट्रीय सण • गांधी जयंती",
+    "tithi_en": "National Holiday • Gandhi Jayanti",
+    "title_mr": "महात्मा गांधी जयंती",
+    "title_en": "Mahatma Gandhi Jayanti",
+    "desc_mr": "राष्ट्रपिता महात्मा गांधी यांची जयंती (राष्ट्रीय सार्वजनिक सुट्टी).",
+    "desc_en": "National holiday marking the birth anniversary of Mahatma Gandhi."
   },
   {
     "date": "2027-10-09",
@@ -282,12 +342,12 @@
   {
     "date": "2027-10-25",
     "category": "ekadashi",
-    "tithi_mr": "कार्तिक कृष्ण एकादशी (रमा एकादशी)",
-    "tithi_en": "Kartika Krishna Ekadashi (Rama Ekadashi)",
+    "tithi_mr": "कार्तिक कृष्ण एकादशी (स्मार्त: २५ ऑक्टो • भागवत: २६ ऑक्टो)",
+    "tithi_en": "Kartika Krishna Ekadashi (Smarta: Oct 25 • Vaishnava: Oct 26)",
     "title_mr": "रमा एकादशी उपवास",
     "title_en": "Rama Ekadashi Fasting",
-    "desc_mr": "कार्तिक कृष्ण एकादशी व्रत व दीपोत्सवापूर्वीचे नामस्मरण.",
-    "desc_en": "Ekadashi fasting in Kartika Krishna Paksha."
+    "desc_mr": "कार्तिक कृष्ण एकादशी व्रत (सोमवार २५ ऑक्टोबर व भागवत एकादशी मंगळवार २६ ऑक्टोबर).",
+    "desc_en": "Ekadashi fasting in Kartika Krishna Paksha (Mon Oct 25 Smarta; Tue Oct 26 Vaishnava)."
   },
   {
     "date": "2027-10-29",
